@@ -1,0 +1,30 @@
+.allpart{
+    justify-content: space-between;
+    display: flex;
+    padding: 0 14px;
+    background: #ffffff;
+}
+.firstpart img{
+  width: 18%;
+  height: 100%;
+}
+.firstpart{
+    width: 33%;
+}
+.secondPart{
+   width: 45%;
+   align-items: center;
+   display: flex;
+}
+.thirdpart{
+    width: 15%;
+    display: flex;
+    align-items: center;
+}
+.secondPart nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-weight: 600;
+}
